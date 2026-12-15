@@ -1,5 +1,5 @@
 public class array1 {
-    public static int majorityElement(int[] nums) { // Added 'static'
+    public int majorityElement(int[] nums) {
         int n = nums.length;
         int count = 0;
         int el = 0; 
@@ -27,14 +27,5 @@ public class array1 {
         }
 
         return -1;
-    }
-
-    public static void main(String[] args) {
-        int[] nums = {2, 2, 1, 1, 1, 2, 2};
-        // int[] arr2 = {3, 2, 3};
-        // int[] arr3 = {1, 2, 3, 4};
-
-        int ans = majorityElement(nums);
-        System.out.println("Majority Element: " + ans); 
     }
 }
